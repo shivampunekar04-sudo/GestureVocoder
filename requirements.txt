@@ -1,0 +1,5 @@
+# Use Python 3.11 or 3.12 (64-bit).
+numpy>=1.26,<2
+mediapipe==0.10.21
+opencv-contrib-python>=4.8,<4.12
+sounddevice>=0.4.6,<1
